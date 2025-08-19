@@ -1,0 +1,26 @@
+ /* Estilo base para la fuente y el fondo */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-image: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        }
+
+        /* Estilo para el placeholder del input */
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* Ocultar las flechas en los inputs de tipo número */
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type=number] {
+            -moz-appearance: textfield;
+        }
+
+        /* Estilo para las opciones del selector para mejorar el contraste */
+        select option {
+            background: #302b63; /* Un color oscuro del fondo para el menú desplegable */
+            color: #ffffff;      /* Texto blanco para un buen contraste */
+        }

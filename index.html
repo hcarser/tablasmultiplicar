@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Tablas de Multiplicar</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 text-white">
+
+    <!-- Contenedor principal con efecto de vidrio -->
+    <div class="w-full max-w-md bg-white/10 backdrop-blur-xl rounded-2xl p-6 sm:p-8 shadow-2xl border border-white/20">
+
+        <!-- Título con efecto neón -->
+        <h1 class="text-3xl font-black text-center mb-6 text-cyan-300 tracking-wider" style="text-shadow: 0 0 10px rgba(0, 255, 255, 0.6);">
+            Tablas de Multiplicar
+        </h1>
+
+        <!-- Controles para seleccionar la tabla -->
+        <div class="space-y-4">
+            <select id="tabla" class="bg-black/20 border border-white/20 rounded-lg px-4 py-3 w-full focus:outline-none focus:ring-2 focus:ring-cyan-400 transition-all duration-300">
+                <option value="">Selecciona una tabla</option>
+                <option value="2">Tabla del 2</option>
+                <option value="3">Tabla del 3</option>
+                <option value="4">Tabla del 4</option>
+                <option value="5">Tabla del 5</option>
+                <option value="6">Tabla del 6</option>
+                <option value="7">Tabla del 7</option>
+                <option value="8">Tabla del 8</option>
+                <option value="9">Tabla del 9</option>
+                <option value="10">Tabla del 10</option>
+                <option value="11">Tabla del 11</option>
+                <option value="12">Tabla del 12</option>
+                <option value="13">Tabla del 13</option>
+                <option value="14">Tabla del 14</option>
+                <option value="15">Tabla del 15</option>
+                <option value="16">Tabla del 16</option>
+            </select>
+            <button onclick="generarEjercicio()" class="bg-cyan-500 hover:bg-cyan-400 text-gray-900 font-bold py-3 px-4 rounded-lg w-full transition duration-300 transform hover:scale-105 shadow-lg shadow-cyan-500/30">
+                Generar Ejercicio
+            </button>
+        </div>
+
+        <!-- Div donde se mostrarán los ejercicios -->
+        <div id="ejercicio" class="mt-6 space-y-3 hidden"></div>
+
+        <!-- Botón para verificar las respuestas -->
+        <button onclick="verificarRespuestas()" id="verificar" class="hidden mt-6 bg-green-500 hover:bg-green-400 text-gray-900 font-bold py-3 px-4 rounded-lg w-full transition duration-300 transform hover:scale-105 shadow-lg shadow-green-500/30">
+            Verificar Respuestas
+        </button>
+
+        <!-- Div para mostrar el resultado final -->
+        <div id="resultado" class="mt-4 text-center font-semibold text-lg h-8 transition-opacity duration-300"></div>
+
+    </div>
+
+    <!-- Modal de alerta personalizado -->
+    <div id="custom-alert" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50 p-4">
+        <div class="bg-white/10 border border-white/20 rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl">
+            <p id="alert-message" class="mb-6 text-lg"></p>
+            <button onclick="closeAlert()" class="bg-cyan-500 hover:bg-cyan-400 text-gray-900 font-bold py-2 px-6 rounded-lg transition duration-300">
+                Entendido
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js">    </script>
+
+</body>
+</html>
